@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Nhập - Chúc Mừng 20-10</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <style>
+        /* CSS nội bộ TẠM THỜI cho trang login, bạn có thể chuyển sang styles.css sau */
+        .login-page {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #fce4ec;
+        }
+        .login-box {
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            width: 350px;
+            text-align: center;
+        }
+        .login-box h2 {
+            color: #d81b60;
+            margin-bottom: 30px;
+        }
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .input-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #4a148c;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ffc1e3;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 1em;
+        }
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #ff4081;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .login-btn:hover {
+            background-color: #d81b60;
+        }
+        .back-link {
+            display: block;
+            margin-top: 15px;
+            color: #4a148c;
+            text-decoration: none;
+            font-size: 0.9em;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body class="login-page">
+    <div class="login-box">
+        <h2>Đăng Nhập Trang Chúc Mừng</h2>
+        <form id="loginForm"> <div class="input-group">
+                <label for="username">Tên đăng nhập :</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Mật khẩu:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="login-btn">Xác nhận</button>
+            <p id="errorMessage" style="color: red; margin-top: 15px;"></p> 
+        </form>
+        <a href="index.html" class="back-link">← Quay lại trang chính</a>
+    </div>
+
+<script>
+    // 1. ĐẶT THÔNG TIN ĐĂNG NHẬP (KIỂM TRA CHỮ HOA/THƯỜNG)
+    const CORRECT_USERNAME = "emthaonhi"; 
+    const CORRECT_PASSWORD = "20thang10"; 
+
+    // 2. Lấy các phần tử DOM (Đã sửa lỗi truy cập ID)
+    const form = document.getElementById('loginForm');
+    const usernameInput = document.getElementById('username');
+    const passwordInput = document.getElementById('password');
+    const errorDisplay = document.getElementById('errorMessage');
+
+    // 3. Xử lý sự kiện khi form được submit
+    form.addEventListener('submit', function(event) {
+        event.preventDefault(); 
+        
+        const enteredUsername = usernameInput.value;
+        const enteredPassword = passwordInput.value;
+
+        // 4. KIỂM TRA MẬT KHẨU
+        if (enteredUsername === CORRECT_USERNAME && enteredPassword === CORRECT_PASSWORD) {
+            errorDisplay.textContent = ""; 
+            // alert("Đăng nhập thành công!"); // Có thể bỏ alert này
+            
+            // CHUYỂN HƯỚNG SANG TRANG MỚI
+            window.location.href = "secret.html"; 
+        } else {
+            // Đăng nhập thất bại
+            errorDisplay.textContent = "Tên đăng nhập hoặc Mật khẩu không đúng. Vui lòng thử lại.";
+        }
+    });
+</script>
+</body>
+</html>

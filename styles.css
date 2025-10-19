@@ -1,0 +1,69 @@
+/* Thiết lập cơ bản */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fce4ec; /* Màu nền hồng nhạt, phù hợp với ngày 20/10 */
+    color: #4a148c; /* Màu chữ tím đậm */
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Tiêu đề */
+header h1 {
+    color: #5d1bd8; /* Màu hồng đậm */
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f48fb1;
+    font-size: 2.5em;
+}
+
+/* Thẻ lời chúc */
+.message-card {
+    margin: 30px 0;
+    padding: 20px;
+    border: 3px dashed #ffc1e3; /* Viền nét đứt màu hồng */
+    border-radius: 10px;
+    background-color: #fff8e1; /* Nền lời chúc màu kem nhạt */
+}
+
+.message-card h2 {
+    color: #880e4f; /* Màu tím hồng */
+    margin-top: 0;
+}
+
+.message-card p {
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+.signature {
+    margin-top: 20px;
+    font-style: italic;
+    color: #6a1b9a;
+}
+
+/* Hình ảnh */
+.main-image {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: 5px solid #80fdff; /* Khung ảnh màu hồng sáng */
+}
+
+/* Chân trang */
+footer {
+    margin-top: 20px;
+    padding: 10px 0;
+    font-size: 0.9em;
+    color: #9c27b0;
+    border-top: 1px solid #f48fb1;
+}
